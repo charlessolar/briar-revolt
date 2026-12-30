@@ -1,0 +1,23 @@
+{
+  "name": "Briar Revolt",
+  "url": "http://localhost:5173",
+  "start": "npm run dev",
+  "script": "taketurn/script.py",
+  "acts": "driver",
+  "soak": {
+    "place": "breachLane"
+  },
+  "keys": {
+    "move": { "axes": { "x": ["a", "d"], "z": ["w", "s"] } },
+    "dash": { "button": "k" },
+    "plant_thistle": { "button": "1" },
+    "plant_sap": { "button": "2" },
+    "plant_pod": { "button": "3" },
+    "plant_bramble": { "button": "4" },
+    "upgrade": { "button": "u" },
+    "reclaim": { "button": "x" },
+    "target_mode": { "button": "t" },
+    "sprout": { "button": "e" },
+    "gale": { "button": "space" }
+  }
+}

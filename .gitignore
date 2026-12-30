@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-single/
+coverage/
+.taketurn/
+runs/
+videos/
+KICKOFF.md
+SESSION.md
+REPORT.md
+report.json
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
